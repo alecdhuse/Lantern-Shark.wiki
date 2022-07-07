@@ -1,0 +1,6 @@
+ISO files can be several different formats.
+
+Formats:
+* Universal Disk Format
+* ISO 9660
+  * El Torito

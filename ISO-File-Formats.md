@@ -4,3 +4,4 @@ Formats:
 * [Universal Disk Format](https://github.com/alecdhuse/Lantern-Shark/wiki/Universal-Disk-Format)
 * ISO 9660
   * El Torito
+  * Rock Ridge

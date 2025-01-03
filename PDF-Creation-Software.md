@@ -1,5 +1,3 @@
-# PDF Creation Software
-
 This page list names and links to various software packages for creating PDF files.
 
 ## [wkhtmltopdf](https://wkhtmltopdf.org/)
